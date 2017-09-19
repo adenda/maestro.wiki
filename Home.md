@@ -1,4 +1,4 @@
-# Kubernetes Redis controller for autoscaling a Redis cluster running inside of a Kubernetes cluster
+# Kubernetes Redis controller for autoscaling a Redis cluster
 
 ## 1. Introduction
 
